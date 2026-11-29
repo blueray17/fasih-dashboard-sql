@@ -1,5 +1,5 @@
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -22,7 +22,7 @@ AND wkt_jml_u<1
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -46,7 +46,7 @@ AND wkt_jml_u <> (wkt_sen_u+wkt_sel_u+wkt_rab_u+wkt_kam_u+wkt_jum_u+wkt_sab_u+wk
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -71,7 +71,7 @@ AND(dif_sight_value<=2 AND dif_hear_value<=2 AND dif_mobi_value<=2 AND dif_hand_
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -96,7 +96,7 @@ AND mjj_emprel_value = 3
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -121,7 +121,7 @@ and MJJ_KBLI_value<=03300
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -146,7 +146,7 @@ AND wkt_sjj=wkt_mjj
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
