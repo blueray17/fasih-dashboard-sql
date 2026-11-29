@@ -1,5 +1,5 @@
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -23,7 +23,7 @@ AND atw_pay_value = 1
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -57,7 +57,7 @@ AND (wkt_uss /
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -81,7 +81,7 @@ OR (dem_age>=15 AND mjj_mult_value is NULL AND (srh_kerja_value=2 AND srh_usaha_
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -105,7 +105,7 @@ AND (mjj_upah_u + mjj_upah_b + MJJ_PLUS_U+MJJ_PLUS_B< 100000)
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -130,7 +130,7 @@ and (MJJ_EMPREL_value = 2 or (MJJ_EMPREL_value =3 and MJJ_CFWCHK_value <=2))
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -155,7 +155,7 @@ AND (MJJ_UPAH_U + MJJ_PLUS_U=0)
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -180,7 +180,7 @@ AND (MJJ_UPAH_B + MJJ_PLUS_B=0)
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -205,7 +205,7 @@ AND mjjemprel2_value=3
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -230,7 +230,7 @@ AND mjj_emprel_value in (2,3,5)
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -255,7 +255,7 @@ AND mjj_p_uph_value >1
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -281,7 +281,7 @@ AND mjc_contra_value=3
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
