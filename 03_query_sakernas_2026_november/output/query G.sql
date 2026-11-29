@@ -1,5 +1,5 @@
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -34,7 +34,7 @@ AND mjj_kbli_value <> 85404
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -69,7 +69,7 @@ AND sjj_kbli_value <> 85404
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
