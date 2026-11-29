@@ -1,5 +1,5 @@
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -27,7 +27,7 @@ AND CAST(mie_soc_a_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -55,7 +55,7 @@ AND CAST(mie_soc_b_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -83,7 +83,7 @@ AND CAST(mie_soc_c_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -111,7 +111,7 @@ AND CAST(mie_soc_d_value AS VARCHAR(100)) IN ('2', '3')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -139,7 +139,7 @@ AND CAST(mie_soc_e_value AS VARCHAR(100)) IN ('2', '97')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -167,7 +167,7 @@ AND CAST(mie_soc_g_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -195,7 +195,7 @@ AND CAST(mie_soc_h_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -223,7 +223,7 @@ AND CAST(mie_soc_i_value AS VARCHAR(100)) = '2'
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -249,7 +249,7 @@ and (CAST(AGF_CHK_A_value AS VARCHAR(100)) = '1' or CAST(AGF_CHK_B_value AS VARC
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -275,7 +275,7 @@ and (CAST(AGF_CHK_A_value AS VARCHAR(100)) = '2' AND CAST(AGF_CHK_B_value AS VAR
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -320,7 +320,7 @@ OR CAST(MJJ_KBLI_value AS VARCHAR(100)) = '94200' OR CAST(MJJ_KBLI_value AS VARC
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -345,7 +345,7 @@ and (CAST(MJJ_KBJI_value AS VARCHAR(100)) >= '0111' and CAST(MJJ_KBJI_value AS V
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -368,7 +368,7 @@ and DEM_AGE>=5 AND CAST(SJJ_EMPREL_value AS VARCHAR(100)) = '5' AND ((CAST(SJJ_K
 -- UNION ALL
 
 -- SELECT art.assignment_id,
---       art.level_2_code                                                                    AS KODE_KAB,
+--       art.level_2_full_code                                                                    AS KODE_KAB,
 --       art.level_6_full_code                                                                    AS SUBSLS,
 --       root.nks                                                                            AS NKS,
 --       root.no_dsrt                                                                        AS DSRT,
@@ -390,7 +390,7 @@ and DEM_AGE>=5 AND CAST(SJJ_EMPREL_value AS VARCHAR(100)) = '5' AND ((CAST(SJJ_K
 -- UNION ALL
 
 -- SELECT art.assignment_id,
---       art.level_2_code                                                                    AS KODE_KAB,
+--       art.level_2_full_code                                                                    AS KODE_KAB,
 --       art.level_6_full_code                                                                    AS SUBSLS,
 --       root.nks                                                                            AS NKS,
 --       root.no_dsrt                                                                        AS DSRT,
@@ -413,7 +413,7 @@ and DEM_AGE>=5 AND CAST(SJJ_EMPREL_value AS VARCHAR(100)) = '5' AND ((CAST(SJJ_K
 -- UNION ALL
 
 -- SELECT art.assignment_id,
---       art.level_2_code                                                                    AS KODE_KAB,
+--       art.level_2_full_code                                                                    AS KODE_KAB,
 --       art.level_6_full_code                                                                    AS SUBSLS,
 --       root.nks                                                                            AS NKS,
 --       root.no_dsrt                                                                        AS DSRT,
