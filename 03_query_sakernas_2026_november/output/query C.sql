@@ -1,5 +1,5 @@
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -26,7 +26,7 @@ AND (dem_edf_kd_value IS NULL OR dem_edf_kd_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -53,7 +53,7 @@ AND (dem_kdpl_x_value IS NULL OR dem_kdpl_x_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -79,7 +79,7 @@ AND (mjj_kbli_value IS NULL OR mjj_kbli_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -105,7 +105,7 @@ AND (mjj_kbji_value IS NULL OR mjj_kbji_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -132,7 +132,7 @@ AND (sjj_kbli_value IS NULL OR sjj_kbli_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -159,7 +159,7 @@ AND (sjj_kbji_value IS NULL OR sjj_kbji_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
@@ -186,7 +186,7 @@ AND (mpk_kbli_value IS NULL OR mpk_kbli_value = '')
 UNION ALL
 
 SELECT art.assignment_id,
-       art.level_2_code                                                                    AS KODE_KAB,
+       art.level_2_full_code                                                                    AS KODE_KAB,
        art.level_6_full_code                                                                    AS SUBSLS,
        root.nks                                                                            AS NKS,
        root.no_dsrt                                                                        AS DSRT,
