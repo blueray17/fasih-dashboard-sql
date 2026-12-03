@@ -131,7 +131,7 @@ FROM tle_c7706a44.art_roster art
                    ON p.assignment_id = root.assignment_id
 WHERE base.is_active = 1
   AND dem_age >= 5
-  and (mjj_upah_u+mjj_upah_b)>3500000
+  and (mjj_upah_u+mjj_upah_b)<3500000
   and (TRY_CAST(art.mjj_kbJi_value AS FLOAT) BETWEEN 1111 AND 1439
     OR
     TRY_CAST(art.mjj_kbJi_value AS FLOAT) BETWEEN 2111 AND 2659) 
