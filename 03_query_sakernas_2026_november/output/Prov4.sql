@@ -8,7 +8,7 @@ SELECT art.assignment_id,
        art.dem_name                                                                        AS NAMA_ART,
        CONCAT('p.PML: ',p.PML,'; p.PPL: ',p.PPL,'; Status: ',base.assignment_status_alias) AS petugas,
        root.catatan,
-       'PROV19'                                                                            AS kode_query
+       'PROV57'                                                                            AS kode_query
 FROM tle_c7706a44.art_roster art
          LEFT JOIN tle_c7706a44.root_table root
                    ON root.assignment_id = art.assignment_id
